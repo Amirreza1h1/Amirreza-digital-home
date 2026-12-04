@@ -59,6 +59,16 @@ export const education: Education[] = [
 export const teachingRoles: TeachingRole[] = [];
 export const certificates: Certificate[] = [
   {
+    title: 'Intermediate Machine Learning',
+    issuer: 'Kaggle',
+    issuedDate: '3 December 2026',
+    status: 'completed',
+    image: assetPath('/Kaggle/Amirreza Hajizadeh - Intermediate Machine Learning.png'),
+    imageWidth: 4800,
+    imageHeight: 2960,
+    description: 'Completed the Intermediate Machine Learning course through Kaggle Learn.',
+  },
+  {
     title: 'Pandas',
     issuer: 'Kaggle',
     issuedDate: '20 November 2026',
